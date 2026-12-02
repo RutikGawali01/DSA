@@ -58,7 +58,7 @@ public class min_stack_2 {
 
         while(!st.isEmpty()){
             System.out.println(" top : "  + st.top());
-            System.out.println("min : " + st.getmin());
+            // System.out.println("min : " + st.getmin());
             st.pop();
         }
     }

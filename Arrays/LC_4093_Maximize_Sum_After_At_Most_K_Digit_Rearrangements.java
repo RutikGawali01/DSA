@@ -6,7 +6,7 @@ public class LC_4093_Maximize_Sum_After_At_Most_K_Digit_Rearrangements {
 
 
     class Solution {
-        public long maximizeSum(int[] nums, int k) {
+        public static long maximizeSum(int[] nums, int k) {
             int n = nums.length;
 
             long sum = 0;
@@ -69,7 +69,7 @@ public class LC_4093_Maximize_Sum_After_At_Most_K_Digit_Rearrangements {
 
     public static void main(String[] args) {
 
-        System.out.println(maximizeSum(new int[]{102,90,14} , 2));
+//        System.out.println(maximizeSum(new int[]{102,90,14} , 2));
 
     }
 }
